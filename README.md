@@ -2,10 +2,13 @@
 
 Enterproject React + Vite 프로젝트
 
+- project내부에서 npm install
+- npm run dev
+- http://localhost:5173/ 접속 (기본 IP)
 
 
 
---------------- deafult description ----------------
+--------------- default description ----------------
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
